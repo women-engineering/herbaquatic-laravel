@@ -1,0 +1,272 @@
+[
+    {
+        "no":  1,
+        "nama_gulma":  "Ageratum conyzoidez",
+        "foto":  "gulma_01.jpeg"
+    },
+    {
+        "no":  2,
+        "nama_gulma":  "Alternanthera philoxeroides",
+        "foto":  "gulma_02.jpeg"
+    },
+    {
+        "no":  3,
+        "nama_gulma":  "Aeschynomene indica",
+        "foto":  "gulma_03.jpeg"
+    },
+    {
+        "no":  4,
+        "nama_gulma":  "Amaranthus spinosus",
+        "foto":  "gulma_04.jpeg"
+    },
+    {
+        "no":  5,
+        "nama_gulma":  "Asystasia gangetica",
+        "foto":  "gulma_05.jpeg"
+    },
+    {
+        "no":  6,
+        "nama_gulma":  "Bidens pilosa",
+        "foto":  "gulma_06.jpeg"
+    },
+    {
+        "no":  7,
+        "nama_gulma":  "Borreria alata",
+        "foto":  "gulma_07.jpeg"
+    },
+    {
+        "no":  8,
+        "nama_gulma":  "Borreria latifolia",
+        "foto":  "gulma_08.jpeg"
+    },
+    {
+        "no":  9,
+        "nama_gulma":  "Crassocephalum crepidioides",
+        "foto":  "gulma_09.jpeg"
+    },
+    {
+        "no":  10,
+        "nama_gulma":  "Cyperus kyllingia",
+        "foto":  "gulma_10.jpeg"
+    },
+    {
+        "no":  11,
+        "nama_gulma":  "Cyperus rotundus",
+        "foto":  "gulma_11.jpeg"
+    },
+    {
+        "no":  12,
+        "nama_gulma":  "Cyperus iria",
+        "foto":  "gulma_12.jpeg"
+    },
+    {
+        "no":  13,
+        "nama_gulma":  "Eleusine indica",
+        "foto":  "gulma_13.jpeg"
+    },
+    {
+        "no":  14,
+        "nama_gulma":  "Emilia shoncifolia",
+        "foto":  "gulma_14.jpeg"
+    },
+    {
+        "no":  15,
+        "nama_gulma":  "Commelina diffusa",
+        "foto":  "gulma_15.jpeg"
+    },
+    {
+        "no":  16,
+        "nama_gulma":  "Erigeron bonariensis l",
+        "foto":  "gulma_16.jpeg"
+    },
+    {
+        "no":  17,
+        "nama_gulma":  "Eclipta prostate",
+        "foto":  "gulma_17.jpeg"
+    },
+    {
+        "no":  18,
+        "nama_gulma":  "Echinochloa crus-galli",
+        "foto":  "gulma_18.jpeg"
+    },
+    {
+        "no":  19,
+        "nama_gulma":  "Coleus monostachyus",
+        "foto":  "gulma_19.jpeg"
+    },
+    {
+        "no":  20,
+        "nama_gulma":  "Calopogonium mucunoides",
+        "foto":  "gulma_20.jpeg"
+    },
+    {
+        "no":  21,
+        "nama_gulma":  "Chromolaena odorata",
+        "foto":  "gulma_21.jpeg"
+    },
+    {
+        "no":  22,
+        "nama_gulma":  "Cyperus difformis",
+        "foto":  "gulma_22.jpeg"
+    },
+    {
+        "no":  23,
+        "nama_gulma":  "Cleome rutidosperma",
+        "foto":  "gulma_23.jpeg"
+    },
+    {
+        "no":  24,
+        "nama_gulma":  "Clidemia hirta",
+        "foto":  "gulma_24.jpeg"
+    },
+    {
+        "no":  25,
+        "nama_gulma":  "Crassochepalum crepidiodes",
+        "foto":  "gulma_25.jpeg"
+    },
+    {
+        "no":  26,
+        "nama_gulma":  "Cleome rutidosperma dc.",
+        "foto":  "gulma_26.jpeg"
+    },
+    {
+        "no":  27,
+        "nama_gulma":  "Coleus monostachyus (p.beauv.) A.j.paton",
+        "foto":  "gulma_27.jpeg"
+    },
+    {
+        "no":  28,
+        "nama_gulma":  "Cyperus brevifolius",
+        "foto":  "gulma_28.jpeg"
+    },
+    {
+        "no":  29,
+        "nama_gulma":  "Echinochloa colona",
+        "foto":  "gulma_29.jpeg"
+    },
+    {
+        "no":  30,
+        "nama_gulma":  "Echinochloa cruss",
+        "foto":  "gulma_30.jpeg"
+    },
+    {
+        "no":  31,
+        "nama_gulma":  "Eclipta prostrata",
+        "foto":  "gulma_31.jpeg"
+    },
+    {
+        "no":  32,
+        "nama_gulma":  "Euphorbia hirta",
+        "foto":  "gulma_32.jpeg"
+    },
+    {
+        "no":  33,
+        "nama_gulma":  "Eragrostis unioloides",
+        "foto":  "gulma_33.jpeg"
+    },
+    {
+        "no":  34,
+        "nama_gulma":  "Fimbristylis miliacea",
+        "foto":  "gulma_34.jpeg"
+    },
+    {
+        "no":  35,
+        "nama_gulma":  "Hygrophila polysperma",
+        "foto":  "gulma_35.jpeg"
+    },
+    {
+        "no":  36,
+        "nama_gulma":  "Imperata cylindrica",
+        "foto":  "gulma_36.jpeg"
+    },
+    {
+        "no":  37,
+        "nama_gulma":  "Lantana camara",
+        "foto":  "gulma_37.jpeg"
+    },
+    {
+        "no":  38,
+        "nama_gulma":  "Leptochloa chinensis",
+        "foto":  "gulma_38.jpeg"
+    },
+    {
+        "no":  39,
+        "nama_gulma":  "Ludwigia octovalvis",
+        "foto":  "gulma_39.jpeg"
+    },
+    {
+        "no":  40,
+        "nama_gulma":  "Mimosa pudica",
+        "foto":  "gulma_40.jpeg"
+    },
+    {
+        "no":  41,
+        "nama_gulma":  "Melastoma malabhatricum",
+        "foto":  "gulma_41.jpeg"
+    },
+    {
+        "no":  42,
+        "nama_gulma":  "Mimosa invisa",
+        "foto":  "gulma_42.jpeg"
+    },
+    {
+        "no":  43,
+        "nama_gulma":  "Nephrolepis biserata",
+        "foto":  "gulma_43.jpeg"
+    },
+    {
+        "no":  44,
+        "nama_gulma":  "Oxalis corimbosa",
+        "foto":  "gulma_44.jpeg"
+    },
+    {
+        "no":  45,
+        "nama_gulma":  "Praxelis clematidea",
+        "foto":  "gulma_45.jpeg"
+    },
+    {
+        "no":  46,
+        "nama_gulma":  "Praxelis clematidea (griseb.) R.m.king \u0026 h rob",
+        "foto":  "gulma_46.jpeg"
+    },
+    {
+        "no":  47,
+        "nama_gulma":  "Paspalum conjugatum",
+        "foto":  "gulma_47.jpeg"
+    },
+    {
+        "no":  48,
+        "nama_gulma":  "Rottboellia exaltata",
+        "foto":  "gulma_48.jpeg"
+    },
+    {
+        "no":  49,
+        "nama_gulma":  "Sphenoclea zeylanica",
+        "foto":  "gulma_49.jpeg"
+    },
+    {
+        "no":  50,
+        "nama_gulma":  "Setaria plicata",
+        "foto":  "gulma_50.jpeg"
+    },
+    {
+        "no":  51,
+        "nama_gulma":  "Sida rhombifolia",
+        "foto":  "gulma_51.jpeg"
+    },
+    {
+        "no":  52,
+        "nama_gulma":  "Stachytarpheta indica",
+        "foto":  "gulma_52.jpeg"
+    },
+    {
+        "no":  53,
+        "nama_gulma":  "Vernonia cinerea",
+        "foto":  "gulma_53.jpeg"
+    },
+    {
+        "no":  54,
+        "nama_gulma":  "Wedelia trilobata",
+        "foto":  "gulma_54.jpeg"
+    }
+]

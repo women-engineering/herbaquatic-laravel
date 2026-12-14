@@ -1,0 +1,11 @@
+*.docx
+*.log
+.DS_Store
+Thumbs.db
+herbreal/
+laravel-herb/.env
+laravel-herb/node_modules/
+laravel-herb/vendor/
+laravel-herb/storage/*.key
+laravel-herb/storage/logs/*.log
+aquadmin/login/temp*/
